@@ -1,0 +1,41 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/projects",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/skills",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/return-policy",
+      "permanent": true
+    },
+    {
+      "source": "/video-editing",
+      "destination": "/reel-editing",
+      "permanent": true
+    },
+    {
+      "source": "/tracking-setup",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/social-media-management",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/ecommerce-development",
+      "destination": "/services",
+      "permanent": true
+    }
+  ]
+}
